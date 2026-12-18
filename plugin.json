@@ -1,0 +1,17 @@
+{
+  "name": "hpe-medical-device-class-abcd",
+  "displayName": "Phân loại Trang thiết bị y tế (Loại A, B, C, D) và công bố tiêu chuẩn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-medical-device-class-abcd",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Phân loại Trang thiết bị y tế (Loại A, B, C, D) và công bố tiêu chuẩn - phân loại mức độ rủi ro Trang thiết bị y tế | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-medical-device-class-abcd cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-medical-device-class-abcd"
+  ]
+}
